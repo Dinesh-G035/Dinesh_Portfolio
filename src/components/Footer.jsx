@@ -45,7 +45,7 @@ const Footer = () => {
             {[
               { Icon: FaGithub, href: 'https://github.com/Dinesh-G035', label: 'GitHub' },
               { Icon: FaLinkedin, href: 'https://linkedin.com/in/dineshg09', label: 'LinkedIn' },
-              { Icon: SiLeetcode, href: 'https://leetcode.com/u/Dinesh-G035', label: 'LeetCode' },
+              { Icon: SiLeetcode, href: 'https://leetcode.com/u/Dinesh_G05/', label: 'LeetCode' },
               { Icon: FaEnvelope, href: 'mailto:dineshcse3778@gmail.com', label: 'Email' },
             ].map(({ Icon, href, label }) => (
               <a
