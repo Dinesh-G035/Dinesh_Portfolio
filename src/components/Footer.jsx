@@ -43,10 +43,10 @@ const Footer = () => {
           {/* Social Icons */}
           <div className="flex items-center gap-4">
             {[
-              { Icon: FaGithub, href: 'https://github.com', label: 'GitHub' },
-              { Icon: FaLinkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-              { Icon: SiLeetcode, href: 'https://leetcode.com', label: 'LeetCode' },
-              { Icon: FaEnvelope, href: 'mailto:dinesh@example.com', label: 'Email' },
+              { Icon: FaGithub, href: 'https://github.com/Dinesh-G035', label: 'GitHub' },
+              { Icon: FaLinkedin, href: 'https://linkedin.com/in/dineshg09', label: 'LinkedIn' },
+              { Icon: SiLeetcode, href: 'https://leetcode.com/Dinesh-G035', label: 'LeetCode' },
+              { Icon: FaEnvelope, href: 'mailto:dineshcse3778@gmail.com', label: 'Email' },
             ].map(({ Icon, href, label }) => (
               <a
                 key={label}
