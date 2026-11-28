@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-scroll';
 import { HiMenuAlt3, HiX } from 'react-icons/hi';
-import resumePdf from '../assets/Dinesh_G_Resume.pdf';
+import resumePdf from '../assets/611223104035_Dinesh_G.pdf';
 
 /* ── Navigation links ────────────────────────────────────────── */
 const navLinks = [
@@ -83,7 +83,7 @@ const Navbar = () => {
           <li>
             <a
               href={resumePdf}
-              download="Dinesh_G_Resume.pdf"
+              download="611223104035_Dinesh_G.pdf"
               className="btn-secondary text-sm !py-2 !px-5"
               aria-label="Download Resume"
             >
@@ -129,7 +129,7 @@ const Navbar = () => {
                 </li>
               ))}
               <li>
-                <a href={resumePdf} download="Dinesh_G_Resume.pdf" className="btn-secondary text-sm !py-2 !px-5">
+                <a href={resumePdf} download="611223104035_Dinesh_G.pdf" className="btn-secondary text-sm !py-2 !px-5">
                   Resume
                 </a>
               </li>

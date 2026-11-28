@@ -1,32 +1,47 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaCertificate, FaExternalLinkAlt } from 'react-icons/fa';
+import { FaCertificate } from 'react-icons/fa';
 
 /* ── Certifications data ─────────────────────────────────────── */
 const certifications = [
   {
-    title: 'Industry 4.0',
-    issuer: 'NPTEL',
-    desc: 'Comprehensive course on Industry 4.0 technologies, IoT, smart manufacturing, and digital transformation.',
-    color: '#3B82F6',
-  },
-  {
     title: 'Affective Computing',
     issuer: 'NPTEL',
+    achievement: 'Elite Certification - 74%',
     desc: 'Study of emotional intelligence in computing, sentiment analysis, and human-computer interaction.',
     color: '#8B5CF6',
   },
-  {
-    title: 'Java Development',
-    issuer: 'Certification',
-    desc: 'Advanced Java programming, OOP principles, multithreading, and enterprise application development.',
-    color: '#ED8B00',
-  },
+  
   {
     title: 'Web Development',
-    issuer: 'Certification',
+    issuer: 'Imagecon',
     desc: 'Modern web development with HTML, CSS, JavaScript, responsive design, and front-end frameworks.',
     color: '#10B981',
+  },
+  {
+    title: 'Advanced Java',
+    issuer: 'GeeksforGeeks',
+    desc: 'Enhanced knowledge of advanced Java programming concepts, object-oriented programming and application development, strengthening technical, coding and problem-solving skills.',
+    color: '#2F8D46',
+  },
+  {
+    title: 'Git & GitHub',
+    issuer: 'Udemy',
+    desc: 'Gained knowledge of version control, repository management, branching, merging, commit tracking and collaborative software development using Git and GitHub.',
+    color: '#F05032',
+  },
+  {
+    title: 'Ethical Hacking',
+    issuer: 'NPTEL',
+    achievement: 'Elite Certification - 60%',
+    desc: 'Developed knowledge of cybersecurity fundamentals, network security, vulnerability assessment, penetration testing and ethical hacking methodologies.',
+    color: '#2563EB',
+  },
+  {
+    title: 'UI/UX Design',
+    issuer: 'Great Learning',
+    desc: 'Gained an understanding of user interface design, user experience principles, wireframing, prototyping and user-centered design techniques for creating intuitive digital interfaces.',
+    color: '#EC4899',
   },
 ];
 
@@ -50,7 +65,7 @@ const Certifications = () => {
         </motion.div>
 
         {/* ── Cards grid ── */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {certifications.map((cert, i) => (
             <motion.div
               key={cert.title}
@@ -81,6 +96,13 @@ const Certifications = () => {
               <h3 className="text-lg font-bold text-white mb-2 group-hover:text-[#F97316] transition-colors">
                 {cert.title}
               </h3>
+
+              {/* Achievement */}
+              {cert.achievement && (
+                <p className="text-xs font-semibold text-[#FBBF24] mb-2">
+                  {cert.achievement}
+                </p>
+              )}
 
               {/* Description */}
               <p className="text-sm text-[#94A3B8] leading-relaxed">{cert.desc}</p>

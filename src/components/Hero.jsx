@@ -22,7 +22,6 @@ import {
 import { FaJava } from "react-icons/fa6";
 
 import profileImage from "../assets/611223104035_Dinesh_G_CSE.png";
-import resumePdf from "../assets/Dinesh_G_Resume.pdf";
 
 const TechIcon = ({ Icon, color, position, delay }) => {
   return (

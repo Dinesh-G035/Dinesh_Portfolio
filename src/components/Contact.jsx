@@ -6,16 +6,20 @@ import {
 
 /* ── Contact info items ──────────────────────────────────────── */
 const contactInfo = [
-  { icon: FaEnvelope, label: 'Email', value: 'dinesh@dineshcse3778.com', href: 'mailto:dineshcse3778@gmail.com' },
+  { icon: FaEnvelope, label: 'Email', value: 'dineshcse3778@gmail.com', href: 'mailto:dineshcse3778@gmail.com' },
   { icon: FaPhone, label: 'Phone', value: '+918122920161', href: 'tel:+918122920161' },
   { icon: FaMapMarkerAlt, label: 'Location', value: 'Tamil Nadu, India', href: null },
   { icon: FaGithub, label: 'GitHub', value: 'github.com/Dinesh-G035', href: 'https://github.com/Dinesh-G035' },
   { icon: FaLinkedin, label: 'LinkedIn', value: 'linkedin.com/in/dineshg09', href: 'https://linkedin.com/in/dineshg09' },
 ];
 
+const recipientEmail = 'dineshcse3778@gmail.com';
+
 const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
+  const [isSending, setIsSending] = useState(false);
+  const [submitError, setSubmitError] = useState('');
   const [errors, setErrors] = useState({});
 
   const validate = () => {
@@ -28,7 +32,7 @@ const Contact = () => {
     return errs;
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     const errs = validate();
     if (Object.keys(errs).length > 0) {
@@ -36,12 +40,40 @@ const Contact = () => {
       return;
     }
     setErrors({});
-    // Simulate submission
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
+    setSubmitError('');
+    setIsSending(true);
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${recipientEmail}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject,
+          message: formData.message,
+          _subject: `Portfolio: ${formData.subject}`,
+          _template: 'table',
+          _captcha: false,
+        }),
+      });
+
+      const result = await response.json();
+      if (!response.ok || result.success === false) {
+        throw new Error('Email service rejected the message');
+      }
+
+      setSubmitted(true);
       setFormData({ name: '', email: '', subject: '', message: '' });
-    }, 4000);
+      setTimeout(() => setSubmitted(false), 4000);
+    } catch {
+      setSubmitError('Could not send your message. Please try again or email me directly.');
+    } finally {
+      setIsSending(false);
+    }
   };
 
   const handleChange = (e) => {
@@ -132,7 +164,9 @@ const Contact = () => {
                 >
                   <FaCheckCircle className="text-5xl text-[#10B981] mb-4" />
                   <h4 className="text-xl font-bold text-white mb-2">Message Sent!</h4>
-                  <p className="text-[#94A3B8]">Thank you for reaching out. I'll get back to you soon.</p>
+                  <p className="text-[#94A3B8]">
+                    Thank you for reaching out. I'll get back to you soon.
+                  </p>
                 </motion.div>
               ) : (
                 <>
@@ -197,10 +231,17 @@ const Contact = () => {
                     whileHover={{ scale: 1.03 }}
                     whileTap={{ scale: 0.97 }}
                     type="submit"
+                    disabled={isSending}
                     className="btn-primary w-full"
                   >
-                    <FaPaperPlane className="text-sm" /> Send Message
+                    <FaPaperPlane className="text-sm" />
+                    {isSending ? 'Sending...' : 'Send Message'}
                   </motion.button>
+                  {submitError && (
+                    <p className="text-sm text-red-400 text-center" role="alert">
+                      {submitError}
+                    </p>
+                  )}
                 </>
               )}
             </form>
