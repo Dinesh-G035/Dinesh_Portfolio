@@ -6,6 +6,7 @@ import ProjectCard from './ProjectCard';
 const Projects = () => {
   const projectGroups = [
     { id: 'software', title: 'Software Projects', projects: projectsData.filter((project) => project.projectType === 'software') },
+    { id: 'design', title: 'Design Projects', projects: projectsData.filter((project) => project.projectType === 'design') },
     { id: 'hardware', title: 'Hardware Projects', projects: projectsData.filter((project) => project.projectType === 'hardware') }
   ];
 

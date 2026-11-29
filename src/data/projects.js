@@ -111,40 +111,88 @@ export const projectsData = [
   },
   {
     id: 7,
-    title: 'Online Reservation System',
-    description: 'A menu-driven Java command-line application for creating, retrieving, and cancelling reservations, with input validation and exception handling.',
+    title: 'ATS CVCracker (Resume Checker)',
+    description: 'A client-side web application that analyzes resume compatibility with Applicant Tracking Systems (ATS), evaluates resume content and formatting, identifies missing keywords against job descriptions, and provides real-time scoring with optional AI-powered improvement suggestions.',
     highlights: [
-      'User information and reservation management',
-      'Reservation creation, lookup, and cancellation',
-      'Input validation',
-      'Object-oriented programming with classes and encapsulation'
+      'Resume compatibility analysis for Applicant Tracking Systems',
+      'Resume content and formatting evaluation',
+      'Missing keyword detection against job descriptions',
+      'Real-time resume scoring',
+      'Optional AI-powered improvement suggestions'
     ],
-    tech: ['Java', 'OOP', 'CLI Application Development'],
-    role: 'Java Developer',
-    github: 'https://github.com/Dinesh-G035/virtual-classroom',
+    tech: ['React.js', 'Vite', 'Tailwind CSS', 'Context API', 'Recharts', 'PDF.js', 'Mammoth', 'OpenAI API'],
+    role: 'Full-Stack Developer',
+    github: 'https://github.com/Dinesh-G035/Resume-Checker',
     featured: true,
     projectType: 'software',
-    category: 'Java Application'
+    category: 'ATS Resume Analysis'
   },
   {
     id: 8,
-    title: 'Library Management System',
-    description: 'A Java application for maintaining library book records and managing the everyday process of searching, issuing, and returning books.',
+    title: 'Spotify Web Page UI Design',
+    description: 'A Spotify-inspired web interface designed to deliver a modern and intuitive music streaming experience, focusing on visual aesthetics, organized content presentation, playlist layouts, seamless navigation, and user-centered design principles.',
     highlights: [
-      'Add and manage book records',
-      'Search for available books',
-      'Issue and return books',
-      'Track availability and display book records'
+      'Visual hierarchy and typography',
+      'Color theory and layout design',
+      'Organized music and playlist presentation',
+      'Seamless navigation and user experience'
     ],
-    tech: ['Java', 'OOP', 'Data Management'],
-    role: 'Java Developer',
-    github: 'https://github.com/Dinesh-G035/virtual-classroom',
+    tech: ['UI/UX Design', 'Visual Hierarchy', 'Typography', 'Color Theory', 'Layout Design', 'User Experience'],
+    role: 'UI/UX Designer',
     featured: true,
-    projectType: 'software',
-    category: 'Java Application'
+    projectType: 'design',
+    category: 'Web Interface Design'
   },
   {
     id: 9,
+    title: 'Restaurant Web Page UI Design',
+    description: 'A modern restaurant website interface designed to showcase food menus, featured dishes, restaurant information, and dining services. It focuses on attractive visual presentation, intuitive navigation, and an engaging customer experience.',
+    highlights: [
+      'Food menus and featured dish presentation',
+      'Restaurant information and dining services',
+      'Visual hierarchy, typography, and color theory',
+      'Responsive layout and user experience'
+    ],
+    tech: ['Visual Hierarchy', 'Typography', 'Color Theory', 'Responsive Layout', 'User Experience'],
+    role: 'UI/UX Designer',
+    featured: true,
+    projectType: 'design',
+    category: 'Website Design'
+  },
+  {
+    id: 10,
+    title: 'Online Shopping Web Page UI Design',
+    description: 'A user-friendly e-commerce website interface designed to simplify online shopping through organized product listings, product categories, intuitive navigation, and a visually appealing shopping experience.',
+    highlights: [
+      'Organized product listings and categories',
+      'Product card design and e-commerce layout',
+      'Intuitive user navigation',
+      'Visual hierarchy and user-centered design'
+    ],
+    tech: ['Product Card Design', 'E-Commerce Layout', 'Visual Hierarchy', 'User Navigation', 'User-Centered Design'],
+    role: 'UI/UX Designer',
+    featured: true,
+    projectType: 'design',
+    category: 'E-Commerce'
+  },
+  {
+    id: 11,
+    title: 'Mobile App Signup Flow',
+    description: 'A modern mobile application signup interface designed to provide a simple and seamless user registration experience. It focuses on intuitive input fields, clear navigation, consistent visual elements, and reducing friction during user onboarding.',
+    highlights: [
+      'Simple and seamless user registration',
+      'Intuitive input fields and clear navigation',
+      'Consistent visual elements',
+      'Reduced friction during user onboarding'
+    ],
+    tech: ['Mobile UI Design', 'User Onboarding', 'Form Design', 'Interaction Design', 'Usability'],
+    role: 'UI/UX Designer',
+    featured: true,
+    projectType: 'design',
+    category: 'Mobile Application Design'
+  },
+  {
+    id: 12,
     title: 'IoT-Based Distance Monitoring System',
     description: 'An IoT system that measures the distance to an object with an ultrasonic sensor and sends readings over Wi-Fi to ThingSpeak for remote monitoring and visualization.',
     highlights: [
@@ -159,7 +207,7 @@ export const projectsData = [
     category: 'IoT & Cloud Computing'
   },
   {
-    id: 10,
+    id: 13,
     title: 'Smart Dustbin',
     description: 'A sensor-controlled waste bin concept for contactless disposal. An ultrasonic sensor detects a nearby object and signals a servo motor to open and then close the lid.',
     highlights: [
