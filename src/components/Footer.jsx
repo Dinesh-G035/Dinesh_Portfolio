@@ -68,8 +68,7 @@ const Footer = () => {
         {/* Copyright */}
         <div className="text-center text-xs text-[#94A3B8]">
           <p className="flex items-center justify-center gap-1 flex-wrap">
-            © 2026 Dinesh G. Designed and Developed with{' '}
-            <FaHeart className="text-red-500 inline text-xs mx-0.5" /> using React, Tailwind CSS, and Framer Motion.
+            © 2026 Dinesh G.
           </p>
         </div>
       </div>
